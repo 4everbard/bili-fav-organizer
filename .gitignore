@@ -1,0 +1,24 @@
+# ---- 个人数据，绝对不要提交 ----
+fav_raw*.json
+plan.json
+plan_draft.json
+unassigned.json
+journal_*.json
+report.html
+
+# 示例方案是虚构数据，要保留
+!examples/plan.example.json
+
+# ---- 工具 / 环境 ----
+.workbuddy/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
