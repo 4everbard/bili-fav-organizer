@@ -94,7 +94,7 @@ B 站没有批量整理收藏夹的能力。默认收藏夹像个收件箱，一
   "source_media_id": "<照抄 folder.media_id>",
   "privacy": 1,
   "folders": [
-    { "title": "计算机科学", "items": [ { "aid": 123456, "type": 2, "bvid": "BV1xx411c7mD" } ] }
+    { "title": "<你的分类名>", "items": [ { "aid": 123456, "type": 2, "bvid": "BV1xx411c7mD" } ] }
   ]
 }
 4. 最后附一份自检报告：

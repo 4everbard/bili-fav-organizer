@@ -6,9 +6,6 @@ unassigned.json
 journal_*.json
 report.html
 
-# 示例方案是虚构数据，要保留
-!examples/plan.example.json
-
 # ---- 工具 / 环境 ----
 .workbuddy/
 __pycache__/
