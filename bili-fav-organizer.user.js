@@ -1,11 +1,15 @@
 // ==UserScript==
 // @name         B站收藏夹整理器
 // @name:en      Bilibili Favorites Organizer
-// @namespace    bili-fav-organizer
-// @version      1.1.0
+// @namespace    https://github.com/4everbard/bili-fav-organizer
+// @version      1.1.1
 // @description  扫描收藏夹 → 导出 JSON → 按方案批量新建收藏夹并移动内容。全程在浏览器本地运行，登录凭证不外传。
 // @author       4everbard
 // @license      MIT
+// @homepageURL  https://github.com/4everbard/bili-fav-organizer
+// @supportURL   https://github.com/4everbard/bili-fav-organizer/issues
+// @updateURL    https://cdn.jsdelivr.net/gh/4everbard/bili-fav-organizer@main/bili-fav-organizer.user.js
+// @downloadURL  https://cdn.jsdelivr.net/gh/4everbard/bili-fav-organizer@main/bili-fav-organizer.user.js
 // @match        https://*.bilibili.com/*
 // @run-at       document-idle
 // @grant        none
@@ -30,13 +34,15 @@
 (function () {
   'use strict';
 
+  const VERSION = '1.1.1';
+
   // 每次运行都重建面板，方便反复调试时不会「已经运行过了」直接退出
   const oldPanel = document.getElementById('bfz-panel');
   if (oldPanel) oldPanel.remove();
   const oldMini = document.querySelector('.bfz-mini');
   if (oldMini) oldMini.remove();
   window.__BFZ_LOADED__ = true;
-  console.log('%c[收藏夹整理器] v1.1.0 脚本已注入 ✓', 'color:#fb7299;font-weight:700');
+  console.log(`%c[收藏夹整理器] v${VERSION} 脚本已注入 ✓`, 'color:#fb7299;font-weight:700');
 
   /* ============================ 配置 ============================ */
 
@@ -309,7 +315,7 @@
       <div class="bfz-head">
         <span class="bfz-dot"></span>
         <span class="bfz-name">收藏夹整理器</span>
-        <span class="bfz-ver">v1.0</span>
+        <span class="bfz-ver">v${VERSION}</span>
         <button class="bfz-x" title="收起">×</button>
       </div>
       <div class="bfz-tabs">
